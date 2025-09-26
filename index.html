@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conferencia Tech 2024</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilo para el fondo oscuro del modal que se activa con JS */
+        .modal-backdrop {
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-indigo-700 text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg font-semibold mb-3">25 de Octubre de 2025 | Centro de Convenciones</p>
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-6">
+                🚀 Tech Innovación Summit
+            </h1>
+            <p class="text-xl max-w-2xl mx-auto mb-8">
+                Tres días de conferencias, talleres y networking sobre el futuro de la inteligencia artificial y el desarrollo web.
+            </p>
+            <button id="openModalBtn" class="bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold py-3 px-8 rounded-lg text-lg transition duration-300 shadow-xl">
+                ¡Regístrate Ahora!
+            </button>
+        </div>
+    </header>
+    <!-- contenedor de las tarjetas de los miembros del equipo -->
+    <section class="py-20 px-4">
+        <div class="container mx-auto max-w-7xl">
+            <!-- encabezado -->
+             <div class="text-left mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 text-center">Nuestro Equipo</h2>
+                <p class="text-lg text-gray-400 max-w-8xl text-center">
+                    somos un grupo dinamico de personas apasionadas por el desarrolloweb y la logica de programacion 
+                </p>
+             </div>
+             <!-- Contenedor de las tarjetas de los miembros del equipo -->
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 ">
+                    <!-- persona 1 -->
+                     <div class="bg-indigo-700 p-6 rouded-2xl shadow-lg tarnsition-transform duration-300 hover:scale-105  rounded-xl">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLwhQOOwv2GInOb5RresdozhdFnYTs9Bh1gg&s" alt="aca va una imagen" class="w-full h-80 object-cover object-top rounded-xl mb-6">
+                        <h3 class="text-2xl font-semibold text-white">MiduDev </h3>
+                        <p class="text-gray-300 mb-4">Front-end</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-300 hover:text-white transition duration-200">
+                                <svg  xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="95 -900 800 800" width="24px" fill="currentColor"><path d="M616-242q-27 1-51.5 1.5t-43.5.5h-41q-71 0-133-2-53-2-104.5-5.5T168-257q-26-7-45-26t-26-45q-6-23-9.5-56T82-447q-2-36-2-73t2-73q2-30 5.5-63t9.5-56q7-26 26-45t45-26q23-6 74.5-9.5T347-798q62-2 133-2t133 2q53 2 104.5 5.5T792-783q26 7 45 26t26 45q6 23 9.5 56t5.5 63q2 36 2 73v17q-19-8-39-12.5t-41-4.5q-83 0-141.5 58.5T600-320q0 21 4 40.5t12 37.5ZM400-400l208-120-208-120v240Zm360 200v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Z"/>
+                                </svg>
+                                <a href="#" class="text-gray-300 hover:text-white transition duration-200">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.768s.784-1.768 1.75-1.768 1.75.79 1.75 1.768-.784 1.768-1.75 1.768zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                    </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="bg-indigo-700 p-6 rouded-2xl shadow-lg tarnsition-transform duration-300 hover:scale-105  rounded-xl">
+                        <img src="https://media.licdn.com/dms/image/v2/D4D03AQF9KokAyZpzVQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1702482768687?e=2147483647&v=beta&t=2uGQg2-X7nVXbz2q0O_kMoaypJXdCkbDTCsazZySZUI" alt="aca va una imagen" class="w-full h-80 object-cover object-top rounded-xl mb-6">
+                        <h3 class="text-2xl font-semibold  text-white">Maxi Programa </h3>
+                        <p class="text-gray-300 mb-4">Front-end</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-300 hover:text-white transition duration-200">
+                                <svg  xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="95 -900 800 800" width="24px" fill="currentColor"><path d="M616-242q-27 1-51.5 1.5t-43.5.5h-41q-71 0-133-2-53-2-104.5-5.5T168-257q-26-7-45-26t-26-45q-6-23-9.5-56T82-447q-2-36-2-73t2-73q2-30 5.5-63t9.5-56q7-26 26-45t45-26q23-6 74.5-9.5T347-798q62-2 133-2t133 2q53 2 104.5 5.5T792-783q26 7 45 26t26 45q6 23 9.5 56t5.5 63q2 36 2 73v17q-19-8-39-12.5t-41-4.5q-83 0-141.5 58.5T600-320q0 21 4 40.5t12 37.5ZM400-400l208-120-208-120v240Zm360 200v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Z"/>
+                                </svg>
+                                <a href="#" class="text-gray-300 hover:text-white transition duration-200">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.768s.784-1.768 1.75-1.768 1.75.79 1.75 1.768-.784 1.768-1.75 1.768zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                    </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="bg-indigo-700 p-6 rouded-2xl shadow-lg tarnsition-transform duration-300 hover:scale-105  rounded-xl">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvyJ-7z-1kEbrFqvJr3FuB_4Nhe-fcjmnG0JvlnXPjKKXxXBd36y9Vtd0c8zdfMjpvCgY&usqp=CAU" alt="aca va una imagen" class="w-full h-80 object-cover object-top rounded-xl mb-6">
+                        <h3 class="text-2xl font-semibold text-white">Dager </h3>
+                        <p class="text-gray-400 mb-4">Front-end</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-300 hover:text-white transition duration-200">
+                                <svg  xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="95 -900 800 800" width="24px" fill="currentColor"><path d="M616-242q-27 1-51.5 1.5t-43.5.5h-41q-71 0-133-2-53-2-104.5-5.5T168-257q-26-7-45-26t-26-45q-6-23-9.5-56T82-447q-2-36-2-73t2-73q2-30 5.5-63t9.5-56q7-26 26-45t45-26q23-6 74.5-9.5T347-798q62-2 133-2t133 2q53 2 104.5 5.5T792-783q26 7 45 26t26 45q6 23 9.5 56t5.5 63q2 36 2 73v17q-19-8-39-12.5t-41-4.5q-83 0-141.5 58.5T600-320q0 21 4 40.5t12 37.5ZM400-400l208-120-208-120v240Zm360 200v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Z"/>
+                                </svg>
+                                <a href="#" class="text-gray-300 hover:text-white transition duration-200">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.768s.784-1.768 1.75-1.768 1.75.79 1.75 1.768-.784 1.768-1.75 1.768zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                    </svg>
+                            </a>
+                        </div>
+                    </div>
+              </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-100 py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Agenda Destacada</h2>
+            <ul class="max-w-3xl mx-auto space-y-4">
+                <li class="bg-white p-4 rounded-lg shadow flex justify-between items-center">
+                    <div>
+                        <p class="font-bold text-lg">09:00 - 10:00</p>
+                        <p class="text-indigo-600">Apertura y Keynote Principal</p>
+                    </div>
+                    <span class="text-sm text-gray-500">MiduDev</span>
+                </li>
+                <li class="bg-white p-4 rounded-lg shadow flex justify-between items-center">
+                    <div>
+                        <p class="font-bold text-lg">10:30 - 12:30</p>
+                        <p class="text-indigo-600">Taller Práctico de Node.js</p>
+                    </div>
+                    <span class="text-sm text-gray-500">Maxi Programa</span>
+                </li>
+                <li class="bg-white p-4 rounded-lg shadow flex justify-between items-center">
+                    <div>
+                        <p class="font-bold text-lg">14:00 - 15:30</p>
+                        <p class="text-indigo-600">Panel de Debate: Ética en la Tecnología</p>
+                    </div>
+                    <span class="text-sm text-gray-500">Varios Expertos</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 Tech Innovación Summit. Todos los derechos reservados.</p>
+            <p class="mt-2 text-sm">Síguenos en redes sociales | Contacto: info@techsummit.com</p>
+            
+        </div>
+    </footer>
+
+    <div id="registrationModal" class="fixed inset-0 hidden z-50 overflow-y-auto modal-backdrop">
+        <div class="flex items-center justify-center min-h-screen">
+            <div class="bg-white p-8 rounded-lg shadow-2xl max-w-lg w-full m-4 relative transform transition-all">
+                <button id="closeModalBtn" class="absolute top-4 right-4 text-gray-600 hover:text-gray-900 text-2xl font-bold">&times;</button>
+                
+                <h2 class="text-3xl font-bold text-indigo-700 mb-6 text-center">Registro al Evento</h2>
+                
+                <form id="registrationForm">
+                    <div class="mb-4">
+                        <label for="name" class="block text-gray-700 font-medium mb-2">Nombre Completo</label>
+                        <input type="text" id="name" name="name" required class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-700 font-medium mb-2">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 rounded-lg transition duration-300">
+                        Confirmar Registro
+                    </button>
+                    
+                    <p id="message" class="mt-4 text-center text-green-600 font-semibold hidden">¡Registro exitoso! Te enviamos un correo.</p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const openBtn = document.getElementById('openModalBtn');
+            const closeBtn = document.getElementById('closeModalBtn');
+            const modal = document.getElementById('registrationModal');
+            const form = document.getElementById('registrationForm');
+            const message = document.getElementById('message');
+
+            // --- Funcionalidad del Modal ---
+
+            // Abre el modal
+            openBtn.addEventListener('click', () => {
+                modal.classList.remove('hidden');
+            });
+
+            // Cierra el modal
+            closeBtn.addEventListener('click', () => {
+                modal.classList.add('hidden');
+                // Opcional: limpiar el formulario al cerrar
+                form.reset();
+                message.classList.add('hidden');
+            });
+
+            // Cierra el modal al hacer clic fuera del contenido
+            modal.addEventListener('click', (e) => {
+                // Si el clic fue directamente en el fondo oscuro (el modal mismo)
+                if (e.target === modal) {
+                    modal.classList.add('hidden');
+                    form.reset();
+                    message.classList.add('hidden');
+                }
+            });
+            
+            // Cierra el modal con la tecla ESC
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    modal.classList.add('hidden');
+                    form.reset();
+                    message.classList.add('hidden');
+                }
+            });
+
+            // --- Funcionalidad del Formulario de Registro ---
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault(); // Detiene el envío normal del formulario
+
+                // 1. Recoger datos (opcional, si quisieras enviarlos a un backend)
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                
+                console.log('Datos recogidos:');
+                console.log('Nombre:', name);
+                console.log('Email:', email);
+
+                // 2. Simular el envío exitoso (aquí iría tu llamada AJAX/fetch real)
+                
+                // Muestra un mensaje de éxito
+                message.classList.remove('hidden');
+                
+                // Oculta el formulario después de un breve tiempo
+                setTimeout(() => {
+                    form.reset(); // Limpia los campos
+                    modal.classList.add('hidden'); // Cierra el modal
+                    message.classList.add('hidden'); // Oculta el mensaje
+                }, 3000); // Cierra después de 3 segundos
+            });
+        });
+    </script>
+</body>
+</html>
